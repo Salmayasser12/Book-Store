@@ -1,0 +1,39 @@
+/* .bckground-color {
+  background-color: #bfefb5b1;
+} */
+
+.button-color {
+  background-color: #fff9c4;
+  border-color:#fff9c4;
+  color: #001f54;
+;
+}
+
+.button-color:hover {
+  background-color: #f5f5f5
+;
+  border-color: #f5f5f5
+;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px #fff9c4;
+}
+
+.submitted-card {
+  background-color: #f8f9fa;
+  border-left: 5px solid #fff9c4;
+  border-radius: 10px;
+  padding: 15px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.submitted-card:hover {
+  transform: scale(1.02);
+}
+
+.submitted-card .card-title {
+  color: #001f54;
+  font-weight: 600;
+}
+

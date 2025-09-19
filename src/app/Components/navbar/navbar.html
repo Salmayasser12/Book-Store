@@ -1,0 +1,51 @@
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/home">
+      <strong> 🌍 Book Verse</strong>
+    </a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <!-- Home -->
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/home"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: true }"
+          >
+            Home
+          </a>
+        </li>
+
+        <!-- Books -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/productSearch" routerLinkActive="active"> Books </a>
+        </li>
+
+        <!-- Cart -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/cart" routerLinkActive="active"> Cart </a>
+        </li>
+
+      </ul>
+
+      <!-- Authentication Form -->
+      <div class="d-flex gap-3 justify-content-center">
+        <a class="btn btn-darkblue px-4" routerLink="/register"> Sign Up </a>
+        <a class="btn btn-darkblue px-4" routerLink="/login"> Log In </a>
+      </div>
+    </div>
+  </div>
+</nav>

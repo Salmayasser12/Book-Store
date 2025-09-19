@@ -1,0 +1,22 @@
+h1 {
+  letter-spacing: 1px;
+}
+
+.btn-darkblue {
+  background-color: #0D1B2A;
+  color: #ffff;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-darkblue:hover {
+  background-color: #132F4C;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}

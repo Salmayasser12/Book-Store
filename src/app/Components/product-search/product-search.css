@@ -1,0 +1,14 @@
+.form-control:focus {
+  box-shadow: 0 0 8px #fff176; 
+  border-color: #fff176;
+}
+
+.form-select:focus {
+  box-shadow: 0 0 8px #fff176;
+  border-color: #fff176;
+}
+
+.form-select.border-success:focus {
+  box-shadow: 0 0 8px #fff176;
+  border-color: #fff176;
+}

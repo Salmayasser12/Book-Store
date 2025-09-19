@@ -1,0 +1,15 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-4">
+    <router-outlet></router-outlet>
+
+<button class="btn mb-2"
+        style="border:2px solid #001f54; color:#001f54;"
+        (click)="showClock = !showClock">
+    {{ showClock ? 'Hide Clock' : 'Show Clock' }}
+</button>
+  @if(showClock){
+    <app-clock></app-clock>
+  }
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "The Great Gatsby",
+    "category": "Fiction",
+    "price": 9.99,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/81af+MCATTL.jpg"
+  },
+  {
+    "id": 2,
+    "title": "To Kill a Mockingbird",
+    "category": "Fiction",
+    "price": 7.49,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/81OdwZG1mXL.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "category": "Children",
+    "price": 8.99,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/81YOuOGFCJL.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Charlotte's Web",
+    "category": "Children",
+    "price": 6.5,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/81WcnNQ-TBL.jpg"
+  },
+  {
+    "id": 5,
+    "title": "A Brief History of Time",
+    "category": "Science & Technology",
+    "price": 11.95,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/71UypkUjStL.jpg"
+  },
+  {
+    "id": 6,
+    "title": "The Selfish Gene",
+    "category": "Science & Technology",
+    "price": 10.25,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/91oUb3KZK-L.jpg"
+  }
+]

@@ -1,0 +1,30 @@
+<div class="container mb-4">
+  <div class="row g-2 align-items-center">
+    <div class="col-12 col-md-6">
+<input
+  type="text"
+  class="form-control"
+  placeholder="Search by Book Name..."
+  [(ngModel)]="searchText"
+  style="border: 2px solid #001f54; color: #001f54;"
+/>
+
+    </div>
+
+    <div class="col-12 col-md-6">
+      <select class="form-select"
+        [(ngModel)]="selectedCategoryID"
+        style="border: 2px solid #001f54; color: #001f54;">
+        <option value="">All Categories ..</option>
+
+        @for (cat of categories; track cat.ID)
+        {
+           <option [value]="cat.ID">{{ cat.Name }}</option>
+        }
+      </select>
+
+    </div>
+  </div>
+</div>
+
+<app-products [searchText]="searchText" [selectedCategoryID]="selectedCategoryID"></app-products>
